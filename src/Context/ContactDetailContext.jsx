@@ -3,7 +3,7 @@ import { Outlet, useParams } from "react-router";
 import { ContactContext } from "./ContactContext";
 
 
-const ContactDetailContext = createContext()
+export const ContactDetailContext = createContext()
 
 export function ContactDetailContextProvider() {
     console.log("Contexto de detalle de contacto ACTIVADO")
